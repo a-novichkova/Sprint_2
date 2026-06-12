@@ -10,6 +10,7 @@ class Comedy(Movies):
         super().__init__(movies)
 
     def add_movie(self):
+        super().add_movie()
         return f'Комедии: {self.movies}'
     
 class Drama(Movies):
@@ -17,9 +18,10 @@ class Drama(Movies):
         super().__init__(movies)
 
     def add_movie(self):
+        super().add_movie()
         return f'Драма: {self.movies}'
     
-movie = Comedy('Большой куш')
+movie = Comedy(['Большой куш'])
 print(movie.add_movie())
-movie = Drama('Оружейный барон')
+movie = Drama(['Оружейный барон'])
 print(movie.add_movie())

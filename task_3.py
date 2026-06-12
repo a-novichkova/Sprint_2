@@ -1,5 +1,3 @@
-points = 0
-
 class PointsForPlace:
     
     @staticmethod
@@ -29,7 +27,7 @@ class TotalPoints(PointsForPlace, PointsForMeters):
         points_place = self.get_points_for_place(place)
         points_meters = self.get_points_for_meters(meters)
         total = points_place + points_meters
-#        return total
+        return total
 
 
 points_for_place = PointsForPlace()
