@@ -15,11 +15,12 @@ class PointsForMeters:
     
     @staticmethod
     def get_points_for_meters(meters):
+        points = 0
         if meters < 0:
             print ('Количество метров не может быть отрицательным')
         else:
             points = meters * 0.5
-            return points
+        return points
         
 class TotalPoints(PointsForPlace, PointsForMeters):
 
